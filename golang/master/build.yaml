@@ -1,6 +1,6 @@
 {
   "source": "github.com/golang/go.git",
-  "commit": "af3811dd",
+  "commit": "19e48c05",
   "artifacts": [
     "go.tar.gz"
   ],
